@@ -1,16 +1,31 @@
-## Hi there 👋
 
-<!--
-**bondarenkovita35-afk/bondarenkovita35-afk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Vitaliia
 
-Here are some ideas to get you started:
+💻 Student at **Nackademin**, studying **Web Development (.NET)**  
+🌱 Currently learning **C# and .NET**  
+🚀 Building projects step by step and growing as a developer  
+📍 Based in Stockholm, Sweden  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔧 Tech Stack
+- C#, .NET  
+- Git & GitHub  
+- HTML, CSS, JavaScript (basics)  
+- SQL (beginner)
+
+---
+
+## 📂 Projects
+- **VitaApp** – my first .NET application (student project)  
+- **mitt-proekt** – assignment project in C#  
+- **time** – simple time calculator in C#
+
+---
+
+## 📫 Contact
+- [LinkedIn](https://www.linkedin.com/in/vitalia-sivakova-865471187)  
+- ✉️ Email: bondarenkovita35@gmail.com  
+
+---
+⭐️ *Always learning, always building* ⭐️
