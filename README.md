@@ -23,9 +23,9 @@
 ---
 
 ## 📂 Projects
-- **VitaApp** – my first .NET application (student project)  
-- **mitt-proekt** – assignment project in C#  
-- **time** – simple time calculator in C#
+- **VS LiteCode Studio** Personal development studio portflio. HTML, CSS, JavaScript.
+- **Movie Seat Boking** Cinema seat booking application with admin panel and REST API. Technlogies: React (Vite, TypeScript), Node.js. json-server.
+- **Frontend Prtfolio** personal frontend portfolio website. HTML, JS, CSS.
 
 ---
 
