@@ -11,8 +11,14 @@
 ## 🔧 Tech Stack
 - C#, .NET  
 - Git & GitHub  
-- HTML, CSS, JavaScript (basics)  
-- SQL (beginner)
+- HTML, CSS, JavaScript  
+- SQL 
+- React (VITE, TypeScript)
+- Node.js
+- Angular( currently studying)
+- Vue.js
+- REST API (json-server)
+- 
 
 ---
 
